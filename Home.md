@@ -1,11 +1,11 @@
-## KayUI — Documentation
+KayUI — Documentation
 
-## KayUI 1.0.0
-## Mobile Friendly UI Library
+KayUI 1.0.0
+Mobile Friendly UI Library
 
-## KayUI é uma biblioteca de interface gráfica para Roblox, desenvolvida em Lua, com foco em simplicidade, personalização e compatibilidade com dispositivos móveis.
+KayUI é uma biblioteca de interface gráfica para Roblox, desenvolvida em Lua, com foco em simplicidade, personalização e compatibilidade com dispositivos móveis.
 
-## Ela oferece janelas personalizáveis, abas, componentes interativos, temas visuais e notificações.
+Ela oferece janelas personalizáveis, abas, componentes interativos, temas visuais e notificações.
 
 ---
 
@@ -390,13 +390,13 @@ O comportamento de determinados componentes pode depender do dispositivo e do am
 
 Informações do projeto
 
-# Informação| Valor
-# Biblioteca| KayUI
-# Versão| 1.0.0
-# Linguagem| Lua
-# Plataforma| Roblox
-# Interface| Mobile Friendly
-# Autor| Kayron
+Informação| Valor
+Biblioteca| KayUI
+Versão| 1.0.0
+Linguagem| Lua
+Plataforma| Roblox
+Interface| Mobile Friendly
+Autor| Kayron
 
 Repositório oficial:
 https://github.com/Kaka9191/KayUi
